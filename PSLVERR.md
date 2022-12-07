@@ -1,0 +1,2 @@
+# Error response
+PSLVERR is used to indicate an error condition on an APB transfer. Error conditions can occur in both write and read transactions. PSLVERR will be considered valid during the last cycle of an APB transfer, that is in the access phase when PSEL, PENABLE, and PREADY signals will be HIGH. PSLVERR can be used in order to determine any of the invalid data being written or being read during the transfers.
